@@ -1,0 +1,9 @@
+services:
+  frontend:
+    image: shrutimn/frontend:0.2
+    container_name: frontend
+    restart: always
+    ports:
+      - "8081:8081"
+    environment:
+      SPRING_PROFILES_ACTIVE: dev
